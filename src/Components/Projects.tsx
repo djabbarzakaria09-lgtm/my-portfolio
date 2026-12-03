@@ -67,7 +67,7 @@ const PROJECTS_DATA: Project[] = [
         link: "#",
         github: "https://github.com/djabbarzakaria09-lgtm/invoicepro",
         tags: ["Laravel",],
-        videoUrl: "/videos/game.mp4",
+        videoUrl: "/videos/invoicepro.mp4",
     },
 
     {
@@ -77,11 +77,21 @@ const PROJECTS_DATA: Project[] = [
         link: "#",
         github: "https://github.com/djabbarzakaria09-lgtm/interview-coach",
         tags: ["React", "Laravel", "WebSockets"],
-        videoUrl: "/videos/game.mp4",
+        videoUrl: "/videos/interview-coach.mp4",
     },
 
     {
         id: 7,
+        title: "movie_app",
+        image: "https://i.postimg.cc/Dy92TRrR/Screenshot-2026-12-03-115226.png",
+        link: "#",
+        github: "https://github.com/djabbarzakaria09-lgtm/movie_app",
+        tags: ["Flutter", "Dart", "Firebase", "TMDB API"],
+        videoUrl: "/videos/movie_app.mp4",
+    },
+
+    {
+        id: 8,
         title: "Shadow Seekers",
         image: "https://i.postimg.cc/x8NFyptN/Screenshot-2026-02-23-121033.png",
         link: "#",
