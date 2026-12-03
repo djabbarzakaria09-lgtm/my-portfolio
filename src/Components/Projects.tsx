@@ -34,7 +34,7 @@ const PROJECTS_DATA: Project[] = [
     {
         id: 2,
         title: "Academic System",
-        image: "https://i.postimg.cc/fb8vJ4Y3/Screenshot-2026-02-20-163533.png",
+        image: "https://i.postimg.cc/J0bXjN4s/Screenshot-2026-12-03-200719.png",
         link: "#",
         github: "https://github.com/djabbarzakaria09-lgtm/academic-system",
         tags: ["PHP", "Laravel", "MySQL"],
