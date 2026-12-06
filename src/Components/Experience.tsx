@@ -2,244 +2,231 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import * as MdIcons from 'react-icons/md';
 import { SiGooglemarketingplatform, SiWordpress } from 'react-icons/si';
+import { FiArrowUpRight, FiCheckCircle } from 'react-icons/fi';
 import './Experience.css';
 
 export const Experience = () => {
-    const { i18n } = useTranslation();
-    const isRtl = i18n.language === 'ar';
+  const { t, i18n } = useTranslation();
+  const isRtl = i18n.language === 'ar';
 
-    const RESUME_DATA = [
-        {
-            id: 1,
-            icon: <MdIcons.MdBusinessCenter />,
-            period: '2024 - Present',
-            title: 'ANEP Messagerie Express',
-            sub: 'Full Stack Developer (Apprenticeship)',
-            desc: isRtl
-                ? 'المساهمة في تطوير وصيانة الأنظمة البرمجية الداخلية، وبناء حلول متكاملة باستخدام Laravel و React ضمن بيئة عمل مؤسساتية.'
-                : 'Contributing to the development and maintenance of internal enterprise systems, building full-stack solutions with Laravel & React in a corporate environment.',
-            url: 'https://www.anepme.dz/',
-        },
-        {
-            id: 2,
-            icon: <MdIcons.MdCode />,
-            period: '2024',
-            title: 'Spacesortium',
-            sub: 'Frontend Engineering Intern',
-            desc: isRtl
-                ? 'التركيز على تحسين واجهات المستخدم (UI/UX) وكتابة كود نظيف وقابل للصيانة، مع ضمان توافق المواقع مع مختلف الشاشات.'
-                : 'Focused on UI/UX optimization and writing clean, maintainable code, ensuring responsive design across all platforms.',
-            url: 'https://www.spacesortium.com',
-        },
-        {
-            id: 3,
-            icon: <MdIcons.MdSchool />,
-            period: '2024 - Present',
-            title: 'INSFP Sidi Abdellah',
-            sub: 'Higher Technician Degree (Web & Mobile Dev)',
-            desc: isRtl
-                ? 'دراسة متخصصة في هندسة الويب، إدارة قواعد البيانات، وتطوير تطبيقات الجوال باستخدام أحدث التقنيات.'
-                : 'Academic focus on web engineering, database management, and mobile application development using modern frameworks.',
-            url: 'https://www.facebook.com/profile.php?id=100089009375724',
-        },
-        {
-            id: 4,
-            icon: <MdIcons.MdGTranslate />,
-            period: '2024',
-            title: 'Technical English',
-            sub: 'British Council & Insight Academy',
-            desc: isRtl
-                ? 'تعزيز مهارات التواصل باللغة الإنجليزية التقنية لضمان القدرة على العمل ضمن فرق دولية وفهم الوثائق البرمجية.'
-                : 'Enhancing technical English communication skills to work effectively within international teams and understand complex documentation.',
-            url: 'https://www.britishcouncil.dz',
-        },
-    ];
+  const RESUME_DATA = [
+    {
+      id: 1,
+      icon: <MdIcons.MdBusinessCenter />,
+      period: t('exp_1_period'),
+      title: t('exp_1_title'),
+      sub: t('exp_1_role'),
+      desc: t('exp_1_desc'),
+      url: 'https://www.anepme.dz/',
+      highlight: true,
+    },
+    {
+      id: 2,
+      icon: <MdIcons.MdCode />,
+      period: t('exp_2_period'),
+      title: t('exp_2_title'),
+      sub: t('exp_2_role'),
+      desc: t('exp_2_desc'),
+      url: 'https://www.spacesortium.com',
+      highlight: false,
+    },
+    {
+      id: 3,
+      icon: <MdIcons.MdSchool />,
+      period: t('exp_3_period'),
+      title: t('exp_3_title'),
+      sub: t('exp_3_role'),
+      desc: t('exp_3_desc'),
+      url: 'https://www.facebook.com/profile.php?id=100089009375724',
+      highlight: false,
+    },
+    {
+      id: 4,
+      icon: <MdIcons.MdGTranslate />,
+      period: t('exp_4_period'),
+      title: t('exp_4_title'),
+      sub: t('exp_4_role'),
+      desc: t('exp_4_desc'),
+      url: 'https://www.britishcouncil.dz',
+      highlight: false,
+    },
+  ];
 
-    return (
-        <section id="experience" className="py-20 md:py-32 px-4 sm:px-6 max-w-7xl mx-auto overflow-hidden bg-transparent">
+  return (
+    <section id="experience" className="py-20 md:py-28 px-4 sm:px-6 max-w-7xl mx-auto overflow-hidden bg-transparent">
+      {/* Header */}
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-6">
+        <motion.div
+          initial={{ opacity: 0, x: isRtl ? 20 : -20 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className="text-slate-900 dark:text-white"
+        >
+          <div className="flex items-center gap-3 text-cyan-600 dark:text-cyan-400 font-black text-[11px] uppercase tracking-[0.35em] mb-4">
+            <div className="w-8 h-[1.5px] bg-cyan-500/40" />
+            <span>{t('exp_kicker')}</span>
+          </div>
+          <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-none">
+            {t('exp_title_1')}{' '}
+            <span className="text-cyan-600 dark:text-cyan-400 font-light italic">
+              {t('exp_title_2')}
+            </span>
+          </h2>
+        </motion.div>
 
-            {/* ── Header ── */}
-            <div className={`flex flex-col md:flex-row justify-between items-start md:items-end mb-14 md:mb-24 gap-6
-                ${isRtl ? 'md:flex-row-reverse text-right' : 'text-left'}`}>
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className={`text-slate-600 dark:text-slate-400 font-medium text-xs md:text-sm max-w-sm
+            ${isRtl ? 'border-r-2 pr-4' : 'border-l-2 pl-4'}
+            border-cyan-500/30`}
+        >
+          <p className="leading-relaxed">{t('exp_summary')}</p>
+        </motion.div>
+      </div>
 
-                <motion.div
-                    initial={{ opacity: 0, x: isRtl ? 20 : -20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    className="text-slate-900 dark:text-white"
+      {/* Main Experience & Education Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
+        {RESUME_DATA.map((item, i) => (
+          <motion.div
+            key={item.id}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: i * 0.08 }}
+            viewport={{ once: true }}
+          >
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="experience-card group block relative p-6 sm:p-8 rounded-3xl
+                bg-white dark:bg-white/[0.02]
+                border border-slate-200 dark:border-white/10
+                hover:border-cyan-500/40
+                shadow-sm hover:shadow-xl h-full"
+            >
+              <div className="flex justify-between items-start mb-6">
+                <div
+                  className="p-3.5 rounded-2xl text-2xl
+                    bg-slate-100 dark:bg-white/5
+                    text-cyan-600 dark:text-cyan-400
+                    group-hover:bg-cyan-600 group-hover:text-white
+                    transition-all duration-300 flex-shrink-0"
                 >
-                    <div className={`flex items-center gap-3 text-cyan-500 font-black text-[10px] uppercase tracking-[0.4em] mb-4 ${isRtl ? 'flex-row-reverse' : ''}`}>
-                        <div className="w-8 h-[1.5px] bg-cyan-500/30" />
-                        {isRtl ? 'المسار المهني' : 'Professional Path'}
-                    </div>
-                    {/* حجم العنوان أصغر في الهاتف */}
-                    <h2 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-none">
-                        PRO <span className="text-slate-400 dark:text-gray-700 font-light italic">RESUME.</span>
-                    </h2>
-                </motion.div>
+                  {item.icon}
+                </div>
 
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    viewport={{ once: true }}
-                    className={`text-slate-500 dark:text-gray-500 font-medium text-xs md:text-sm max-w-xs
-                        ${isRtl ? 'text-right border-r-2 pr-4' : 'text-left border-l-2 pl-4'}
-                        border-cyan-500/20`}
-                >
-                    <p className="leading-relaxed">
-                        {isRtl
-                            ? 'توثيق للتجارب المهنية والمسار الأكاديمي الذي يجمع بين تطوير البرمجيات والحلول الرقمية المتكاملة.'
-                            : 'A refined chronicle of professional engagements and academic milestones in software engineering and digital solutions.'}
-                    </p>
-                </motion.div>
+                <div className="flex items-center gap-2">
+                  <span
+                    className={`text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full border
+                    ${item.highlight
+                      ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25'
+                      : 'bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10'
+                    }`}
+                  >
+                    {item.period}
+                  </span>
+                  <FiArrowUpRight className="text-slate-400 group-hover:text-cyan-500 transition-colors" size={16} />
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+                  {item.title}
+                </h3>
+                <p className="text-cyan-600 dark:text-cyan-400 font-bold text-xs uppercase tracking-wider">
+                  {item.sub}
+                </p>
+                <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed font-medium pt-1">
+                  {item.desc}
+                </p>
+              </div>
+            </a>
+          </motion.div>
+        ))}
+      </div>
+
+      {/* Additional Capabilities & Online Work Readiness */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6 mt-4 md:mt-6">
+        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <a
+            href="https://www.facebook.com/Formation.Professionnelle.UE?locale=ar_AR"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-6 sm:p-8 rounded-3xl
+              bg-white dark:bg-white/[0.02]
+              border border-slate-200 dark:border-white/10
+              hover:border-cyan-500/40
+              flex flex-row items-center gap-5 h-full
+              transition-all shadow-sm hover:shadow-xl group"
+          >
+            <div className="flex -space-x-3 flex-shrink-0">
+              <div
+                className="w-12 h-12 rounded-2xl bg-emerald-500/10
+                  flex items-center justify-center text-2xl
+                  text-emerald-600 dark:text-emerald-400 border border-emerald-500/20"
+              >
+                <SiGooglemarketingplatform />
+              </div>
+              <div
+                className="w-12 h-12 rounded-2xl bg-cyan-500/10
+                  flex items-center justify-center text-2xl
+                  text-cyan-600 dark:text-cyan-400 border border-cyan-500/20"
+              >
+                <SiWordpress />
+              </div>
             </div>
-
-            {/* ── بطاقات الخبرة ── */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
-                {RESUME_DATA.map((item, i) => (
-                    <motion.div
-                        key={item.id}
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: i * 0.1 }}
-                        viewport={{ once: true }}
-                    >
-                        <a
-                            href={item.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="experience-card group block relative
-                                p-6 sm:p-8 md:p-10
-                                rounded-[2rem] md:rounded-[2.5rem]
-                                bg-white dark:bg-white/[0.01]
-                                border border-slate-200 dark:border-white/5
-                                hover:border-cyan-500/30
-                                transition-all duration-500 shadow-sm hover:shadow-xl h-full"
-                        >
-                            {/* أيقونة + تاريخ */}
-                            <div className="flex justify-between items-start mb-6 md:mb-10">
-                                <div className="p-3 md:p-4 rounded-2xl text-xl md:text-2xl
-                                    bg-slate-50 dark:bg-white/5
-                                    text-slate-600 dark:text-slate-400
-                                    group-hover:bg-cyan-600 group-hover:text-white
-                                    transition-all duration-500 flex-shrink-0">
-                                    {item.icon}
-                                </div>
-                                <span className="text-[9px] font-black text-slate-400 dark:text-gray-600
-                                    uppercase tracking-widest px-3 py-1.5
-                                    bg-slate-50 dark:bg-white/5 rounded-full
-                                    border border-slate-100 dark:border-white/5">
-                                    {item.period}
-                                </span>
-                            </div>
-
-                            {/* المحتوى */}
-                            <div className={`space-y-2 ${isRtl ? 'text-right' : 'text-left'}`}>
-                                <h3 className="text-base sm:text-lg md:text-xl font-bold
-                                    text-slate-900 dark:text-white uppercase tracking-tight
-                                    group-hover:text-cyan-500 transition-colors">
-                                    {item.title}
-                                </h3>
-                                <p className="text-cyan-500 font-black text-[9px] uppercase tracking-[0.15em] italic">
-                                    {item.sub}
-                                </p>
-                                <p className="text-slate-600 dark:text-gray-500 text-xs sm:text-sm leading-relaxed font-medium pt-1">
-                                    {item.desc}
-                                </p>
-                            </div>
-                        </a>
-                    </motion.div>
-                ))}
+            <div>
+              <h4 className="font-black text-[10px] uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-1">
+                {t('exp_extra_1_kicker')}
+              </h4>
+              <p className="font-bold text-slate-900 dark:text-white text-base group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+                {t('exp_extra_1_title')}
+              </p>
+              <p className="text-[11px] text-cyan-600 dark:text-cyan-400 font-bold mt-0.5">
+                {t('exp_extra_1_sub')}
+              </p>
+              <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium mt-2">
+                {t('exp_extra_1_desc')}
+              </p>
             </div>
+          </a>
+        </motion.div>
 
-            {/* ── الكفاءات الإضافية ── */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6 mt-4 md:mt-6">
-
-                {/* Marketing & CMS */}
-                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-                    <a
-                        href="https://www.facebook.com/Formation.Professionnelle.UE?locale=ar_AR"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-6 sm:p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem]
-                            bg-slate-50/50 dark:bg-white/[0.01]
-                            border border-slate-200 dark:border-white/5
-                            flex flex-row items-center gap-5 md:gap-8 h-full
-                            transition-all hover:bg-white dark:hover:bg-white/[0.02]
-                            shadow-sm group"
-                    >
-                        {/* أيقونتان جنباً لجنب */}
-                        <div className="flex -space-x-3 flex-shrink-0">
-                            <div className="w-11 h-11 md:w-14 md:h-14 rounded-2xl bg-emerald-500/10
-                                flex items-center justify-center text-2xl md:text-3xl
-                                text-emerald-600 border border-emerald-500/20
-                                group-hover:bg-emerald-600 group-hover:text-white transition-all">
-                                <SiGooglemarketingplatform />
-                            </div>
-                            <div className="w-11 h-11 md:w-14 md:h-14 rounded-2xl bg-cyan-500/10
-                                flex items-center justify-center text-2xl md:text-3xl
-                                text-cyan-600 border border-cyan-500/20 shadow-xl
-                                group-hover:bg-cyan-600 group-hover:text-white transition-all">
-                                <SiWordpress />
-                            </div>
-                        </div>
-                        <div className={isRtl ? 'text-right' : 'text-left'}>
-                            <h4 className="font-black text-[9px] uppercase tracking-[0.15em] text-slate-400 dark:text-gray-600 mb-1">
-                                Ecosystem Mastery
-                            </h4>
-                            <p className="font-bold text-slate-900 dark:text-white text-sm md:text-base group-hover:text-cyan-500 transition-colors">
-                                Marketing & CMS
-                            </p>
-                            <p className="text-[9px] text-cyan-500 font-bold uppercase italic mt-0.5">
-                                Ecole d'excellence
-                            </p>
-                            <p className="text-[10px] sm:text-xs text-slate-600 dark:text-gray-500 leading-relaxed font-medium mt-2 hidden sm:block">
-                                {isRtl
-                                    ? 'تكامل استراتيجيات SEO وWordPress لتطوير منصات رقمية.'
-                                    : 'Integrating SEO and WordPress for high-conversion digital ecosystems.'}
-                            </p>
-                        </div>
-                    </a>
-                </motion.div>
-
-                {/* CAP Mastery */}
-                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-                    <a
-                        href="https://www.facebook.com/atelierpro18?locale=ar_AR"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-6 sm:p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem]
-                            bg-slate-50/50 dark:bg-white/[0.01]
-                            border border-slate-200 dark:border-white/5
-                            flex flex-row items-center gap-5 md:gap-8 h-full
-                            transition-all hover:bg-white dark:hover:bg-white/[0.02]
-                            shadow-sm group"
-                    >
-                        <div className="w-11 h-11 md:w-14 md:h-14 flex-shrink-0 rounded-2xl
-                            bg-orange-500/10 flex items-center justify-center
-                            text-2xl md:text-3xl text-orange-600 border border-orange-500/20
-                            group-hover:bg-orange-600 group-hover:text-white transition-all">
-                            <MdIcons.MdRestaurant />
-                        </div>
-                        <div className={isRtl ? 'text-right' : 'text-left'}>
-                            <h4 className="font-black text-[9px] uppercase tracking-[0.15em] text-slate-400 dark:text-gray-600 mb-1">
-                                Technical Precision
-                            </h4>
-                            <p className="font-bold text-slate-900 dark:text-white text-sm md:text-base group-hover:text-cyan-500 transition-colors">
-                                Professional CAP
-                            </p>
-                            <p className="text-[9px] text-cyan-500 font-bold uppercase italic mt-0.5">
-                                Analytical Methodology
-                            </p>
-                            <p className="text-[10px] sm:text-xs text-slate-600 dark:text-gray-500 leading-relaxed font-medium mt-2 hidden sm:block">
-                                {isRtl
-                                    ? 'توظيف منهجية الدقة في تحسين جودة وهيكلة الأكواد البرمجية.'
-                                    : 'Applying meticulous methodologies to optimize code structure and quality.'}
-                            </p>
-                        </div>
-                    </a>
-                </motion.div>
+        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <a
+            href="#contact"
+            className="p-6 sm:p-8 rounded-3xl
+              bg-gradient-to-br from-cyan-500/10 via-white to-blue-500/5
+              dark:from-cyan-500/10 dark:via-white/[0.02] dark:to-blue-500/5
+              border border-cyan-500/30
+              flex flex-row items-center gap-5 h-full
+              transition-all shadow-sm hover:shadow-xl group"
+          >
+            <div
+              className="w-12 h-12 flex-shrink-0 rounded-2xl
+                bg-cyan-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-cyan-500/20"
+            >
+              <FiCheckCircle />
             </div>
-        </section>
-    );
+            <div>
+              <h4 className="font-black text-[10px] uppercase tracking-[0.2em] text-cyan-700 dark:text-cyan-400 mb-1">
+                {t('exp_extra_2_kicker')}
+              </h4>
+              <p className="font-bold text-slate-900 dark:text-white text-base group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+                {t('exp_extra_2_title')}
+              </p>
+              <p className="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold mt-0.5">
+                {t('exp_extra_2_sub')}
+              </p>
+              <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium mt-2">
+                {t('exp_extra_2_desc')}
+              </p>
+            </div>
+          </a>
+        </motion.div>
+      </div>
+    </section>
+  );
 };

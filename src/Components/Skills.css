@@ -1,90 +1,23 @@
-/* ---------------------------------------------------------
-   1. تهيئة قسم المهارات (Skills Section Base)
---------------------------------------------------------- */
+/* Skills Section */
 #skills {
-    overflow: hidden;
-    width: 100%;
-    /* تدرج خلفي ناعم يربط القسم بالهيرو */
-    background: radial-gradient(circle at bottom right, rgba(34, 211, 238, 0.05) 0%, transparent 50%);
-    scroll-margin-top: 100px;
+  overflow: hidden;
+  width: 100%;
+  scroll-margin-top: 100px;
 }
 
-/* ---------------------------------------------------------
-   2. بطاقات المهارات الزجاجية (Glassmorphism)
---------------------------------------------------------- */
 .skills-card {
-    transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.05) !important;
-    background: rgba(255, 255, 255, 0.01) !important;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .skills-card:hover {
-    /* توهج سيان عند تمرير الماوس */
-    border-color: rgba(34, 211, 238, 0.4) !important;
-    box-shadow: 0 25px 50px -20px rgba(34, 211, 238, 0.25);
-    transform: translateY(-8px);
+  transform: translateY(-6px);
 }
 
-/* ---------------------------------------------------------
-   3. توهج الأيقونات (Blue Tech Glow)
---------------------------------------------------------- */
-.group\/item:hover div {
-    /* التوهج أصبح سيان ناعم ليبرز الألوان الأصلية للأيقونات */
-    filter: drop-shadow(0 0 12px rgba(34, 211, 238, 0.4));
-    transform: scale(1.15);
-}
-
-/* ---------------------------------------------------------
-   4. التجاوب للهاتف (Mobile Optimization)
---------------------------------------------------------- */
-@media (max-width: 768px) {
-    #skills {
-        padding-top: 4rem !important;
-        padding-bottom: 4rem !important;
-    }
-
-    /* إصلاح الجريد (Grid) لضمان عدم تداخل الأسماء */
-    .grid-cols-3 {
-        display: grid !important;
-        grid-template-columns: repeat(3, 1fr) !important;
-        row-gap: 25px !important;
-        column-gap: 15px !important;
-    }
-
-    /* العناوين في الهاتف */
-    .text-4xl.md\:text-6xl {
-        font-size: clamp(2.2rem, 10vw, 3rem) !important;
-        line-height: 1.1 !important;
-    }
-
-    /* جعل البطاقات مريحة للمس */
-    #skills .p-10 {
-        padding: 1.8rem 1.2rem !important;
-        border-radius: 2rem !important;
-    }
-
-    /* تصغير الأيقونات قليلاً لتناسب الشاشات الصغيرة جداً */
-    .group\/item svg {
-        width: 32px !important;
-        height: 32px !important;
-    }
-}
-
-/* ---------------------------------------------------------
-   5. دعم العربية (RTL Perfection)
---------------------------------------------------------- */
-[dir="rtl"] #skills .tracking-\[0\.4em\] {
-    letter-spacing: 0 !important;
-    font-family: 'Cairo', sans-serif !important;
-    font-weight: 800;
-}
-
-/* لمعان العنوان العربي */
-[dir="rtl"] #skills h2 {
-    background: linear-gradient(to left, #ffffff, #22d3ee);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+.skill-item:hover .skill-icon {
+  filter: drop-shadow(0 0 12px rgba(34, 211, 238, 0.4));
+  transform: scale(1.12);
 }

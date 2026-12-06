@@ -1,44 +1,28 @@
 /* ---------------------------------------------------------
-   1. الأساسيات (Base)
+   1. Base & Theme Variables
 --------------------------------------------------------- */
 :root {
+  --cyan-primary: #0891b2;
+  --blue-primary: #2563eb;
+}
+
+:root[data-theme="dark"] {
   --cyan-primary: #22d3ee;
   --blue-primary: #3b82f6;
-  --bg-dark: #05020a;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 110px;
-}
-
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Inter', sans-serif;
+  scroll-padding-top: 100px;
 }
 
 /* ---------------------------------------------------------
-   2. نظام الطباعة (Print System)
+   2. Print System
 --------------------------------------------------------- */
-.print-only-container {
-  display: none !important;
-}
-
 @media print {
   @page {
     size: A4 portrait;
     margin: 0;
-  }
-
-  .print-only-container {
-    display: block !important;
-    position: absolute !important;
-    left: 0 !important;
-    top: 0 !important;
-    width: 100% !important;
-    background: white !important;
-    color: black !important;
   }
 
   html,
@@ -54,39 +38,28 @@ body {
 }
 
 /* ---------------------------------------------------------
-   3. تحسينات الهاتف (Mobile)
+   3. RTL Adjustments
 --------------------------------------------------------- */
-@media (max-width: 768px) {
-  nav {
-    padding: 0.8rem 0.4rem !important;
-  }
-
-  nav button,
-  nav a {
-    min-height: 44px;
-  }
-}
-
-/* ---------------------------------------------------------
-   4. دعم العربية (RTL)
---------------------------------------------------------- */
-[dir="rtl"] .tracking-widest {
+[dir="rtl"] .tracking-widest,
+[dir="rtl"] .tracking-\[0\.4em\],
+[dir="rtl"] .tracking-\[0\.3em\],
+[dir="rtl"] .tracking-\[0\.25em\] {
   letter-spacing: 0 !important;
 }
 
 /* ---------------------------------------------------------
-   5. السكرول بار (Scrollbar)
+   4. Scrollbar
 --------------------------------------------------------- */
 ::-webkit-scrollbar {
   width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #05020a;
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: #334155;
   border-radius: 10px;
 }
 
@@ -95,22 +68,20 @@ body {
 }
 
 /* ---------------------------------------------------------
-   6. الأنماط الجمالية (Animations)
+   5. Ambient Glow
 --------------------------------------------------------- */
 @keyframes pulseGlow {
-
   0%,
   100% {
     opacity: 0.08;
     transform: scale(1);
   }
-
   50% {
-    opacity: 0.15;
-    transform: scale(1.05);
+    opacity: 0.14;
+    transform: scale(1.04);
   }
 }
 
-.animate-pulse {
+.animate-ambient-glow {
   animation: pulseGlow 8s ease-in-out infinite;
 }

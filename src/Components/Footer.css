@@ -1,81 +1,10 @@
-/* ---------------------------------------------------------
-   1. Footer Base Configuration
---------------------------------------------------------- */
+/* Footer */
 footer {
-    width: 100%;
-    position: relative;
-    overflow: hidden;
-    /* يمنع ظهور مساحات بيضاء ناتجة عن تأثيرات الإضاءة */
+  width: 100%;
+  position: relative;
+  overflow: hidden;
 }
 
-/* ---------------------------------------------------------
-   2. Background Grid Optimization
---------------------------------------------------------- */
-/* تصحيح طريقة استهداف الخصائص في CSS العادي */
-footer [style*="background-size"] {
-    opacity: 0.02;
-    pointer-events: none;
-}
-
-/* ---------------------------------------------------------
-   3. Mobile Responsive Fixes (إصلاحات الهاتف)
---------------------------------------------------------- */
-@media (max-width: 768px) {
-    footer {
-        margin-top: 4rem;
-        padding-bottom: 2rem;
-    }
-
-    footer h3 {
-        font-size: 2rem !important;
-        line-height: 1.2 !important;
-        text-align: center;
-    }
-
-    footer .flex-col {
-        align-items: center;
-        text-align: center;
-    }
-
-    /* تم حل مشكلة gap-x و gap-y هنا */
-    footer .grid-cols-2 {
-        display: grid !important;
-        column-gap: 2rem !important;
-        /* لضمان بقاء الروابط داخل الشاشة */
-        row-gap: 1.5rem !important;
-    }
-
-    footer .text-\[10px\],
-    footer .text-\[9px\] {
-        font-size: 8px !important;
-        letter-spacing: 0.1em !important;
-        text-align: center;
-    }
-
-    /* جعل قسم المعلومات ينزل تحت بعضه في الهاتف */
-    footer .flex.items-center.gap-6 {
-        flex-direction: column !important;
-        row-gap: 0.5rem !important;
-    }
-}
-
-/* ---------------------------------------------------------
-   4. RTL & Arabic Support
---------------------------------------------------------- */
-[dir="rtl"] footer h3 {
-    font-family: 'Noto Sans Arabic', sans-serif !important;
-    letter-spacing: 0 !important;
-}
-
-[dir="rtl"] footer p {
-    font-family: 'Noto Sans Arabic', sans-serif !important;
-    line-height: 1.8 !important;
-}
-
-/* ---------------------------------------------------------
-   5. Interactive Elements
---------------------------------------------------------- */
 footer a:hover {
-    filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.4));
-    transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }

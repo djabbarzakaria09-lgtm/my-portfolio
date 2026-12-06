@@ -1,158 +1,152 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { FiGithub, FiLinkedin, FiMail, FiArrowUp, FiTerminal } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiMail, FiArrowUp, FiTerminal, FiMessageCircle } from 'react-icons/fi';
+import './Footer.css';
 
 export const Footer = () => {
-    const { t, i18n } = useTranslation();
-    const isRtl = i18n.language === 'ar';
+  const { t, i18n } = useTranslation();
+  const isRtl = i18n.language === 'ar';
+  const currentYear = new Date().getFullYear();
 
-    const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 
-    const navLinks = ['About', 'Skills', 'Experience', 'Projects', 'Contact'];
+  const navLinks = [
+    { id: 'about', label: t('About') },
+    { id: 'skills', label: t('Skills') },
+    { id: 'experience', label: t('Experience') },
+    { id: 'projects', label: t('Projects') },
+    { id: 'contact', label: t('Contact') },
+  ];
 
-    const socials = [
-        { icon: <FiGithub />, link: 'https://github.com/djabbarzakaria09-lgtm', label: 'GitHub' },
-        { icon: <FiLinkedin />, link: '#', label: 'LinkedIn' },
-        { icon: <FiMail />, link: 'mailto:djabbarzakaria09@gmail.com', label: 'Email' },
-    ];
+  const socials = [
+    {
+      icon: <FiGithub size={18} />,
+      link: 'https://github.com/djabbarzakaria09-lgtm',
+      label: 'GitHub',
+      external: true,
+    },
+    {
+      icon: <FiLinkedin size={18} />,
+      link: 'https://www.linkedin.com/in/djebbar-rabie-zakaria-3387b52a9',
+      label: 'LinkedIn',
+      external: true,
+    },
+    {
+      icon: <FiMessageCircle size={18} />,
+      link: 'https://wa.me/213672315413',
+      label: 'WhatsApp',
+      external: true,
+    },
+    {
+      icon: <FiMail size={18} />,
+      link: 'mailto:djabbarzakaria09@gmail.com',
+      label: 'Email',
+      external: false,
+    },
+  ];
 
-    return (
-        <footer className="relative mt-16 md:mt-32 pb-10 px-4 sm:px-6
-            bg-transparent border-t border-slate-200 dark:border-white/5 overflow-hidden">
-
-            {/* شبكة الخلفية */}
-            <div className="absolute inset-0 opacity-[0.02] pointer-events-none">
-                <div className="absolute inset-0
-                    [background-image:linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)]
-                    [background-size:60px_60px]" />
+  return (
+    <footer className="relative mt-16 md:mt-24 pb-10 px-4 sm:px-6 bg-transparent border-t border-slate-200 dark:border-white/10 overflow-hidden">
+      <div className="max-w-7xl mx-auto relative z-10">
+        {/* Top CTA */}
+        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center py-12 md:py-16 gap-6">
+          <div className="flex-1">
+            <motion.h3
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight text-slate-900 dark:text-white mb-3"
+            >
+              {t('footer_cta')}
+            </motion.h3>
+            <div className="flex items-center gap-2.5">
+              <div className="w-2 h-2 bg-emerald-500 rounded-full shadow-[0_0_8px_#10B981] flex-shrink-0" />
+              <p className="text-slate-600 dark:text-slate-400 text-[11px] font-bold uppercase tracking-[0.2em]">
+                {t('footer_status')}
+              </p>
             </div>
+          </div>
 
-            <div className="max-w-7xl mx-auto relative z-10">
+          <motion.button
+            type="button"
+            whileHover={{ y: -3 }}
+            whileTap={{ scale: 0.95 }}
+            onClick={scrollToTop}
+            aria-label="Scroll to top"
+            className="p-4 bg-slate-900 dark:bg-white text-white dark:text-black rounded-2xl shadow-lg hover:bg-cyan-600 dark:hover:bg-cyan-500 dark:hover:text-white transition-all flex-shrink-0"
+          >
+            <FiArrowUp size={20} />
+          </motion.button>
+        </div>
 
-                {/* ── CTA العلوي ── */}
-                <div className={`flex flex-col sm:flex-row justify-between items-center
-                    py-12 md:py-20 gap-6 md:gap-10 ${isRtl ? 'sm:flex-row-reverse' : ''}`}>
-
-                    <div className={`${isRtl ? 'text-right' : 'text-left'} flex-1`}>
-                        <motion.h3
-                            initial={{ opacity: 0, y: 15 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl
-                                font-black uppercase tracking-tight
-                                text-slate-900 dark:text-white mb-3"
-                        >
-                            {isRtl ? 'لنتعاون في مشروعك القادم' : 'PARTNER FOR EXCELLENCE.'}
-                        </motion.h3>
-                        <div className={`flex items-center gap-2 ${isRtl ? 'flex-row-reverse justify-end' : ''}`}>
-                            <div className="w-2 h-2 bg-emerald-500 rounded-full shadow-[0_0_8px_#10B981] flex-shrink-0" />
-                            <p className="text-slate-500 dark:text-gray-500 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.25em]">
-                                {isRtl ? 'متاح للمناقشات التقنية الرسمية' : 'AVAILABLE FOR PROFESSIONAL INQUIRIES'}
-                            </p>
-                        </div>
-                    </div>
-
-                    {/* زر العودة للأعلى */}
-                    <motion.button
-                        whileHover={{ y: -4 }}
-                        whileTap={{ scale: 0.95 }}
-                        onClick={scrollToTop}
-                        aria-label="Scroll to top"
-                        className="p-4 md:p-5 bg-slate-900 dark:bg-white
-                            text-white dark:text-black rounded-2xl shadow-xl
-                            transition-all border border-white/10 flex-shrink-0"
-                    >
-                        <FiArrowUp size={20} />
-                    </motion.button>
-                </div>
-
-                {/* ── الشبكة الرئيسية ── */}
-                {/* هاتف: عمود واحد مرتب — تابلت+: 3 أعمدة */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3
-                    gap-10 md:gap-16 py-10 md:py-16
-                    border-t border-slate-200 dark:border-white/5">
-
-                    {/* الهوية */}
-                    <div className={`flex flex-col ${isRtl ? 'items-end text-right' : 'items-start text-left'}`}>
-                        <div className="flex items-center gap-2 text-lg font-black tracking-tighter
-                            text-slate-900 dark:text-white mb-4 uppercase">
-                            <FiTerminal className="text-cyan-500" />
-                            ZAKARIA<span className="text-slate-400 dark:text-gray-600 font-light">.DJEBBAR</span>
-                        </div>
-                        <p className={`text-slate-500 dark:text-gray-500 text-xs sm:text-sm leading-relaxed max-w-xs font-medium
-                            ${isRtl ? 'border-r-2 pr-4' : 'border-l-2 pl-4'} border-cyan-500/20`}>
-                            {isRtl
-                                ? 'تقني سامٍ متخصص في تطوير البرمجيات، أركز على تقديم حلول تقنية متكاملة تتسم بالدقة والأداء العالي.'
-                                : 'Higher Technician specialized in software development, delivering robust technical solutions with precision and high performance.'}
-                        </p>
-                    </div>
-
-                    {/* روابط التنقل — مخفية في الهاتف الصغير جداً، ظاهرة من sm+ */}
-                    <div className="hidden sm:flex flex-col items-center justify-center">
-                        <div className="grid grid-cols-2 gap-x-10 gap-y-5">
-                            {navLinks.map((item) => (
-                                <a
-                                    key={item}
-                                    href={`#${item.toLowerCase()}`}
-                                    className="text-[11px] font-bold uppercase tracking-widest
-                                        text-slate-500 dark:text-gray-500
-                                        hover:text-cyan-500 dark:hover:text-white transition-all"
-                                >
-                                    {t(item) || item}
-                                </a>
-                            ))}
-                        </div>
-                    </div>
-
-                    {/* روابط التواصل */}
-                    <div className={`flex flex-col ${isRtl ? 'items-end' : 'items-start'} justify-center gap-4`}>
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-gray-600">
-                            Global Connectivity
-                        </p>
-                        <div className="flex gap-3">
-                            {socials.map((social, idx) => (
-                                <a
-                                    key={idx}
-                                    href={social.link}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label={social.label}
-                                    className="p-3 md:p-4
-                                        bg-slate-50 dark:bg-white/[0.03]
-                                        border border-slate-200 dark:border-white/10 rounded-xl
-                                        text-slate-600 dark:text-gray-400
-                                        hover:text-cyan-500 dark:hover:text-white
-                                        hover:border-cyan-500/30 transition-all"
-                                >
-                                    {social.icon}
-                                </a>
-                            ))}
-                        </div>
-                    </div>
-                </div>
-
-                {/* ── الشريط السفلي ── */}
-                <div className={`py-8 border-t border-slate-200 dark:border-white/5
-                    flex flex-col sm:flex-row justify-between items-center gap-4
-                    ${isRtl ? 'sm:flex-row-reverse' : ''}`}>
-
-                    <div className="text-[10px] font-bold tracking-[0.25em] text-slate-400 dark:text-gray-600 uppercase text-center sm:text-left">
-                        © 2026 ZAKARIA DJEBBAR • ALGIERS
-                    </div>
-
-                    <div className="flex items-center gap-4 text-[9px] font-bold tracking-[0.3em]
-                        text-slate-400 dark:text-gray-700 uppercase text-center">
-                        <span>Full-Stack Engineering</span>
-                        <div className="w-1 h-1 bg-cyan-500/30 rounded-full" />
-                        <span className="hidden sm:inline">Apprentice @ ANEP Messagerie</span>
-                    </div>
-                </div>
+        {/* Middle Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 py-10 border-t border-slate-200 dark:border-white/10">
+          {/* Identity */}
+          <div className="flex flex-col items-start">
+            <div className="flex items-center gap-2 text-lg font-black tracking-tighter text-slate-900 dark:text-white mb-3 uppercase">
+              <FiTerminal className="text-cyan-600 dark:text-cyan-400" />
+              ZAKARIA<span className="text-slate-400 dark:text-slate-500 font-light">.DJEBBAR</span>
             </div>
+            <p
+              className={`text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed max-w-xs font-medium
+              ${isRtl ? 'border-r-2 pr-4' : 'border-l-2 pl-4'} border-cyan-500/30`}
+            >
+              {t('footer_bio')}
+            </p>
+          </div>
 
-            {/* توهج سفلي */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2
-                w-full max-w-[600px] h-20 bg-gradient-to-t from-cyan-500/5 to-transparent
-                blur-3xl pointer-events-none" />
-        </footer>
-    );
+          {/* Navigation Links */}
+          <div className="flex flex-col justify-center">
+            <div className="grid grid-cols-2 gap-x-8 gap-y-3.5">
+              {navLinks.map((item) => (
+                <a
+                  key={item.id}
+                  href={`#${item.id}`}
+                  className="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Direct Channels */}
+          <div className="flex flex-col justify-center gap-4">
+            <p className="text-[11px] font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400">
+              {t('footer_connect')}
+            </p>
+            <div className="flex flex-wrap gap-3">
+              {socials.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.link}
+                  target={social.external ? '_blank' : undefined}
+                  rel={social.external ? 'noopener noreferrer' : undefined}
+                  aria-label={social.label}
+                  title={social.label}
+                  className="p-3.5 bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 rounded-xl
+                    text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:border-cyan-500/40 transition-all"
+                >
+                  {social.icon}
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Copyright */}
+        <div className="pt-8 border-t border-slate-200 dark:border-white/10 flex flex-col sm:flex-row justify-between items-center gap-3 text-center">
+          <div className="text-[11px] font-bold tracking-[0.2em] text-slate-500 dark:text-slate-400 uppercase">
+            © {currentYear} RABIE ZAKARIA DJEBBAR • ALGIERS
+          </div>
+
+          <div className="flex items-center gap-3 text-[10px] font-bold tracking-[0.18em] text-slate-500 dark:text-slate-400 uppercase">
+            <span>Full-Stack Web Developer</span>
+            <span className="w-1 h-1 bg-cyan-500 rounded-full" />
+            <span>{t('footer_role')}</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
 };
