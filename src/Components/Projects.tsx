@@ -12,7 +12,7 @@ import {
 } from 'react-icons/fi';
 import './Projects.css';
 
-type Category = 'all' | 'fullstack' | 'frontend' | 'realtime';
+type Category = 'all' | 'fullstack' | 'frontend' | 'mobile' | 'realtime';
 
 interface Project {
   id: number;
@@ -62,7 +62,7 @@ const PROJECTS_DATA: Project[] = [
     title: 'Academic System',
     category: 'fullstack',
     featured: true,
-    image: 'https://i.postimg.cc/fb8vJ4Y3/Screenshot-2026-02-20-163533.png',
+    image: 'https://i.postimg.cc/J0bXjN4s/Screenshot-2026-12-03-200719.png',
     link: '#',
     github: 'https://github.com/djabbarzakaria09-lgtm/academic-system',
     tags: ['PHP', 'Laravel', 'MySQL', 'RBAC'],
@@ -139,6 +139,7 @@ const PROJECTS_DATA: Project[] = [
     link: '#',
     github: 'https://github.com/djabbarzakaria09-lgtm/invoicepro',
     tags: ['Laravel', 'PHP', 'MySQL', 'Billing'],
+    videoUrl: '/videos/invoicepro.mp4',
     highlights: {
       en: [
         'Structured invoice creation, client records & payment status tracking',
@@ -179,6 +180,31 @@ const PROJECTS_DATA: Project[] = [
   },
   {
     id: 7,
+    title: 'Movie App',
+    category: 'mobile',
+    featured: true,
+    image: 'https://i.postimg.cc/Dy92TRrR/Screenshot-2026-12-03-115226.png',
+    link: '#',
+    github: 'https://github.com/djabbarzakaria09-lgtm/movie_app',
+    tags: ['Flutter', 'Dart', 'Firebase', 'TMDB API'],
+    videoUrl: '/videos/movie_app.mp4',
+    highlights: {
+      en: [
+        'Cross-platform Flutter & Dart UI powered by live TMDB API data',
+        'Firebase integration for user authentication and saved watchlists',
+      ],
+      fr: [
+        'Interface multiplateforme Flutter & Dart alimentée par l’API TMDB',
+        'Intégration Firebase pour l’authentification et les favoris',
+      ],
+      ar: [
+        'واجهة جوال متعددة المنصات بـ Flutter و Dart متصلة بـ TMDB API',
+        'دمج Firebase للمصادقة وحفظ قوائم الأفلام المفضلة',
+      ],
+    },
+  },
+  {
+    id: 8,
     title: 'Shadow Seekers',
     category: 'realtime',
     image: 'https://i.postimg.cc/x8NFyptN/Screenshot-2026-02-23-121033.png',
@@ -234,6 +260,11 @@ export const Projects = () => {
         id: 'frontend',
         label: t('filter_frontend'),
         count: PROJECTS_DATA.filter((p) => p.category === 'frontend').length,
+      },
+      {
+        id: 'mobile',
+        label: t('filter_mobile'),
+        count: PROJECTS_DATA.filter((p) => p.category === 'mobile').length,
       },
       {
         id: 'realtime',

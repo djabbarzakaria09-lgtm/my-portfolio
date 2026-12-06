@@ -138,9 +138,9 @@ export const CVTemplate = React.forwardRef<HTMLDivElement, React.HTMLAttributes<
                   desc: 'Full academic portal managing student records, courses, enrollments, and reporting dashboards.',
                 },
                 {
-                  title: 'InvoicePro',
-                  stack: 'Laravel, PHP, MySQL',
-                  desc: 'Invoicing and client billing web application for generating and tracking payment records.',
+                  title: 'Movie App',
+                  stack: 'Flutter, Dart, Firebase, TMDB API',
+                  desc: 'Cross-platform mobile app integrating Firebase auth and TMDB API for browsing and saving movies.',
                 },
                 {
                   title: 'Supermarket Store (Live)',
@@ -188,7 +188,7 @@ export const CVTemplate = React.forwardRef<HTMLDivElement, React.HTMLAttributes<
               <div>
                 <h4 className="text-[10px] font-bold text-slate-800 uppercase">Frontend & Mobile</h4>
                 <p className="text-[10px] text-slate-600 leading-relaxed font-medium">
-                  React.js, TypeScript, Flutter, JavaScript (ES6+), Tailwind CSS, Framer Motion
+                  React.js, TypeScript, Flutter, Dart, JavaScript (ES6+), Tailwind CSS, Framer Motion
                 </p>
               </div>
               <div>

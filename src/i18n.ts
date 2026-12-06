@@ -27,7 +27,7 @@ const resources = {
       view_cv: 'View & Print CV',
       stat_exp_value: '2+ Years',
       stat_exp_label: 'Hands-on Apprenticeship & Dev',
-      stat_proj_value: '7+ Apps',
+      stat_proj_value: '8+ Apps',
       stat_proj_label: 'Full-Stack & Frontend Builds',
       stat_grad_value: '2027',
       stat_grad_label: 'Higher Technician (INSFP)',
@@ -104,6 +104,7 @@ const resources = {
       filter_all: 'All Projects',
       filter_fullstack: 'Full-Stack',
       filter_frontend: 'Frontend & CMS',
+      filter_mobile: 'Mobile (Flutter)',
       filter_realtime: 'Real-Time',
       WatchDemo: 'Video Demo',
       Source: 'GitHub',
@@ -125,6 +126,8 @@ const resources = {
       ProjectDesc6:
         'Interactive interview preparation platform enabling real-time practice sessions and structured feedback workflows.',
       ProjectDesc7:
+        'Cross-platform Flutter mobile app integrating Firebase authentication/storage and the TMDB API for browsing, searching, and tracking movies.',
+      ProjectDesc8:
         'Real-time multiplayer web game powered by React, Laravel, and WebSockets for synchronized live gameplay.',
 
       // Contact
@@ -181,7 +184,7 @@ const resources = {
       view_cv: 'Voir & Imprimer le CV',
       stat_exp_value: '2+ Ans',
       stat_exp_label: 'Apprentissage & Développement',
-      stat_proj_value: '7+ Apps',
+      stat_proj_value: '8+ Apps',
       stat_proj_label: 'Projets Full-Stack & Frontend',
       stat_grad_value: '2027',
       stat_grad_label: 'Technicien Supérieur (INSFP)',
@@ -258,6 +261,7 @@ const resources = {
       filter_all: 'Tous les Projets',
       filter_fullstack: 'Full-Stack',
       filter_frontend: 'Frontend & CMS',
+      filter_mobile: 'Mobile (Flutter)',
       filter_realtime: 'Temps Réel',
       WatchDemo: 'Démo Vidéo',
       Source: 'GitHub',
@@ -279,6 +283,8 @@ const resources = {
       ProjectDesc6:
         'Plateforme interactive d’entraînement aux entretiens avec sessions en temps réel et retours structurés.',
       ProjectDesc7:
+        'Application mobile multiplateforme Flutter intégrant Firebase et l’API TMDB pour explorer, rechercher et suivre des films.',
+      ProjectDesc8:
         'Jeu web multijoueur en temps réel développé avec React, Laravel et WebSockets pour une synchronisation instantanée.',
 
       // Contact
@@ -335,7 +341,7 @@ const resources = {
       view_cv: 'عرض وطباعة CV',
       stat_exp_value: '+2 سنوات',
       stat_exp_label: 'تمهين عملي وتطوير برمجيات',
-      stat_proj_value: '+7 مشاريع',
+      stat_proj_value: '+8 مشاريع',
       stat_proj_label: 'تطبيقات Full-Stack وواجهات',
       stat_grad_value: '2027',
       stat_grad_label: 'تقني سامٍ (معهد INSFP)',
@@ -412,6 +418,7 @@ const resources = {
       filter_all: 'كل المشاريع',
       filter_fullstack: 'Full-Stack',
       filter_frontend: 'واجهات و CMS',
+      filter_mobile: 'تطبيقات الجوال',
       filter_realtime: 'الوقت الفعلي',
       WatchDemo: 'فيديو توضيحي',
       Source: 'الكود (GitHub)',
@@ -433,6 +440,8 @@ const resources = {
       ProjectDesc6:
         'منصة تفاعلية للتدريب على مقابلات العمل تتيح جلسات محاكاة في الوقت الفعلي ومتابعة الأداء.',
       ProjectDesc7:
+        'تطبيق جوال متعدد المنصات بـ Flutter و Dart يدمج خدمات Firebase وواجهة TMDB API لاستعراض الأفلام والبحث وحفظ المفضلة.',
+      ProjectDesc8:
         'لعبة ويب تفاعلية متعددة اللاعبين في الوقت الفعلي مبنية بـ React و Laravel و WebSockets.',
 
       // Contact
