@@ -33,7 +33,7 @@ export const CVTemplate = React.forwardRef<HTMLDivElement, React.HTMLAttributes<
             Full-Stack Web & Mobile Developer (React • Laravel • Flutter • Python)
           </p>
           <p className="text-[11px] font-semibold text-emerald-700">
-            Open to Remote Roles & Freelance Projects • Graduating 2027
+            Open to Remote Roles & Freelance Projects
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export const CVTemplate = React.forwardRef<HTMLDivElement, React.HTMLAttributes<
               </h2>
             </div>
             <p className="text-[11.5px] leading-relaxed text-slate-700 font-medium text-justify">
-              Full-Stack Web & Mobile Developer with hands-on corporate apprenticeship experience building scalable applications using React, TypeScript, Laravel, Flutter, Python, and MySQL. Experienced in developing internal enterprise platforms, role-based dashboards, RESTful APIs, and responsive user interfaces. Currently completing a Higher Technician Degree in Web & Mobile Development (expected graduation 2027) and available immediately for remote engineering roles and freelance projects.
+              Full-Stack Web & Mobile Developer with hands-on corporate experience building scalable applications using React, TypeScript, Laravel, Flutter, Python, and MySQL. Experienced in developing internal enterprise platforms, role-based dashboards, RESTful APIs, and responsive user interfaces. Available immediately for remote engineering roles and freelance projects.
             </p>
           </section>
 
@@ -170,9 +170,11 @@ export const CVTemplate = React.forwardRef<HTMLDivElement, React.HTMLAttributes<
             </div>
             <div>
               <h4 className="text-[11.5px] font-bold text-slate-900">Higher Technician Degree (TS)</h4>
-              <p className="text-[10.5px] text-cyan-700 font-semibold mt-0.5">INSFP Sidi Abdellah</p>
+              <p className="text-[10.5px] text-cyan-700 font-semibold mt-0.5 leading-snug">
+                National Institute Specialized in Vocational Training – Sidi Abdellah (INSFP)
+              </p>
               <p className="text-[10px] text-slate-600 mt-1">Web & Mobile Dev (React, Laravel, Flutter, Python)</p>
-              <p className="text-[10px] font-semibold text-slate-500 mt-0.5">2024 – 2027 (Expected)</p>
+              <p className="text-[10px] font-semibold text-slate-500 mt-0.5">2024 – Present</p>
             </div>
           </section>
 

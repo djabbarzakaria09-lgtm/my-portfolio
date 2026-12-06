@@ -18,7 +18,7 @@ const resources = {
       // Hero
       HERO_NAME_FIRST: 'Rabie Zakaria',
       HERO_NAME_LAST: 'Djebbar',
-      HERO_BADGE: 'Available for Remote & Freelance • Class of 2027',
+      HERO_BADGE: 'Available for Remote & Freelance Work',
       HERO_SUBTITLE: 'Full-Stack Web & Mobile Developer (React • Laravel • Flutter • Python)',
       HERO_DESC:
         'I build fast, reliable web & mobile applications, internal business systems, and modern interfaces—combining enterprise apprenticeship experience with clean engineering.',
@@ -29,8 +29,8 @@ const resources = {
       stat_exp_label: 'Hands-on Apprenticeship & Dev',
       stat_proj_value: '8+ Apps',
       stat_proj_label: 'Full-Stack & Frontend Builds',
-      stat_grad_value: '2027',
-      stat_grad_label: 'Higher Technician (INSFP)',
+      stat_grad_value: 'Web & Mobile',
+      stat_grad_label: 'Higher Technician (INSFP Sidi Abdellah)',
       stat_lang_value: 'EN / FR / AR',
       stat_lang_label: 'Remote Team Ready',
 
@@ -63,7 +63,7 @@ const resources = {
       exp_title_1: 'PRO',
       exp_title_2: 'EXPERIENCE.',
       exp_summary:
-        'Practical corporate development experience alongside formal web & mobile engineering training (graduating 2027).',
+        'Practical corporate development experience paired with specialized Higher Technician training in web & mobile engineering.',
       exp_1_period: '2024 – Present',
       exp_1_title: 'ANEP Messagerie Express',
       exp_1_role: 'Full-Stack Developer (Apprenticeship)',
@@ -74,11 +74,11 @@ const resources = {
       exp_2_role: 'Frontend Engineering Intern',
       exp_2_desc:
         'Engineered responsive UI components, refined UX consistency across screen sizes, and wrote clean, maintainable frontend code in a collaborative team.',
-      exp_3_period: '2024 – 2027 (Expected)',
-      exp_3_title: 'INSFP Sidi Abdellah',
+      exp_3_period: '2024 – Present',
+      exp_3_title: 'National Institute Specialized in Vocational Training – Sidi Abdellah (INSFP)',
       exp_3_role: 'Higher Technician in Web & Mobile Development',
       exp_3_desc:
-        'Apprenticeship-track degree focused on software engineering, Python, relational databases, web frameworks, and Flutter mobile development—available for remote work alongside final studies.',
+        'Apprenticeship-track program focused on software engineering, Python, relational databases, web frameworks, and Flutter mobile development.',
       exp_4_period: '2024',
       exp_4_title: 'British Council & Insight Academy',
       exp_4_role: 'Technical English Certification',
@@ -90,10 +90,10 @@ const resources = {
       exp_extra_1_desc:
         'Combining technical SEO with WordPress and custom frontends to build websites that attract traffic and convert.',
       exp_extra_2_kicker: 'Online Work Readiness',
-      exp_extra_2_title: 'Remote & Freelance Delivery (Class of 2027)',
+      exp_extra_2_title: 'Remote & Freelance Delivery',
       exp_extra_2_sub: 'Async Git • Clean Code • Fast Turnaround',
       exp_extra_2_desc:
-        'Available immediately for remote junior/intern roles, freelance builds, and ongoing web maintenance while completing my 2027 degree.',
+        'Available immediately for remote developer roles, freelance builds, and ongoing web & mobile maintenance.',
 
       // Projects
       projects_kicker: 'Selected Portfolio',
@@ -156,9 +156,9 @@ const resources = {
       footer_cta: 'READY TO CONTRIBUTE TO YOUR TEAM.',
       footer_status: 'OPEN FOR REMOTE ROLES & FREELANCE WORK',
       footer_bio:
-        'Full-Stack Web & Mobile Developer (2027 graduate) focused on reliable React, Laravel, Flutter, and Python applications.',
+        'Full-Stack Web & Mobile Developer focused on building reliable React, Laravel, Flutter, and Python applications.',
       footer_connect: 'Direct Links',
-      footer_role: 'Remote & Freelance Ready • Class of 2027',
+      footer_role: 'Remote & Freelance Ready',
     },
   },
 
@@ -175,7 +175,7 @@ const resources = {
       // Hero
       HERO_NAME_FIRST: 'Rabie Zakaria',
       HERO_NAME_LAST: 'Djebbar',
-      HERO_BADGE: 'Disponible en Remote & Freelance • Promo 2027',
+      HERO_BADGE: 'Disponible en Remote & Freelance',
       HERO_SUBTITLE: 'Développeur Web & Mobile Full-Stack (React • Laravel • Flutter • Python)',
       HERO_DESC:
         'Je conçois des applications web et mobiles rapides et fiables, des outils internes et des interfaces modernes, en alliant expérience en entreprise et ingénierie propre.',
@@ -186,8 +186,8 @@ const resources = {
       stat_exp_label: 'Apprentissage & Développement',
       stat_proj_value: '8+ Apps',
       stat_proj_label: 'Projets Full-Stack & Frontend',
-      stat_grad_value: '2027',
-      stat_grad_label: 'Technicien Supérieur (INSFP)',
+      stat_grad_value: 'Web & Mobile',
+      stat_grad_label: 'Technicien Supérieur (INSFP Sidi Abdellah)',
       stat_lang_value: 'EN / FR / AR',
       stat_lang_label: 'Prêt pour Équipes Remote',
 
@@ -220,7 +220,7 @@ const resources = {
       exp_title_1: 'EXPÉRIENCE',
       exp_title_2: 'PRO.',
       exp_summary:
-        'Expérience concrète en entreprise combinée à une formation supérieure en développement web et mobile (diplôme 2027).',
+        'Expérience concrète en entreprise combinée à une formation supérieure en développement web et mobile.',
       exp_1_period: '2024 – Présent',
       exp_1_title: 'ANEP Messagerie Express',
       exp_1_role: 'Développeur Full-Stack (Apprentissage)',
@@ -231,11 +231,11 @@ const resources = {
       exp_2_role: 'Stagiaire Ingénierie Frontend',
       exp_2_desc:
         'Création de composants UI responsives, amélioration de l’expérience utilisateur et écriture de code frontend propre et maintenable.',
-      exp_3_period: '2024 – 2027 (Prévu)',
-      exp_3_title: 'INSFP Sidi Abdellah',
+      exp_3_period: '2024 – Présent',
+      exp_3_title: 'Institut National Spécialisé de Formation Professionnelle – Sidi Abdellah (INSFP)',
       exp_3_role: 'Technicien Supérieur en Développement Web & Mobile',
       exp_3_desc:
-        'Cursus par apprentissage axé sur le génie logiciel, Python, les bases de données, le web et le développement mobile Flutter — disponible pour des missions à distance en parallèle.',
+        'Cursus par apprentissage axé sur le génie logiciel, Python, les bases de données, le web et le développement mobile Flutter.',
       exp_4_period: '2024',
       exp_4_title: 'British Council & Insight Academy',
       exp_4_role: 'Anglais Technique',
@@ -247,10 +247,10 @@ const resources = {
       exp_extra_1_desc:
         'Intégration du SEO technique et de WordPress pour concevoir des sites rapides et orientés résultats.',
       exp_extra_2_kicker: 'Disponibilité En Ligne',
-      exp_extra_2_title: 'Prêt pour Remote & Freelance (Promo 2027)',
+      exp_extra_2_title: 'Prêt pour Remote & Freelance',
       exp_extra_2_sub: 'Git Async • Code Propre • Livraison Rapide',
       exp_extra_2_desc:
-        'Disponible immédiatement pour des postes juniors à distance, missions freelance et maintenance web pendant ma fin de cursus.',
+        'Disponible immédiatement pour des postes à distance, missions freelance et maintenance d’applications web et mobiles.',
 
       // Projects
       projects_kicker: 'Portfolio Sélectionné',
@@ -313,9 +313,9 @@ const resources = {
       footer_cta: 'PRÊT À REJOINDRE VOTRE ÉQUIPE.',
       footer_status: 'DISPONIBLE EN REMOTE & FREELANCE',
       footer_bio:
-        'Développeur Web & Mobile Full-Stack (diplômé 2027) spécialisé en applications React, Laravel, Flutter et Python fiables.',
+        'Développeur Web & Mobile Full-Stack spécialisé en applications React, Laravel, Flutter et Python fiables.',
       footer_connect: 'Liens Directs',
-      footer_role: 'Prêt Remote & Freelance • Promo 2027',
+      footer_role: 'Prêt Remote & Freelance',
     },
   },
 
@@ -332,7 +332,7 @@ const resources = {
       // Hero
       HERO_NAME_FIRST: 'رابيع زكريا',
       HERO_NAME_LAST: 'جبار',
-      HERO_BADGE: 'متاح للعمل عن بُعد والفريلانس • خريج 2027',
+      HERO_BADGE: 'متاح للعمل عن بُعد ومشاريع الفريلانس',
       HERO_SUBTITLE: 'مطور ويب وجوال متكامل (React • Laravel • Flutter • Python)',
       HERO_DESC:
         'أبني تطبيقات ويب وجوال سريعة وموثوقة، أنظمة شركات داخلية، وواجهات حديثة — أجمع بين الخبرة العملية في المؤسسات وجودة الكود النظيف.',
@@ -343,8 +343,8 @@ const resources = {
       stat_exp_label: 'تمهين عملي وتطوير برمجيات',
       stat_proj_value: '+8 مشاريع',
       stat_proj_label: 'تطبيقات Full-Stack وواجهات',
-      stat_grad_value: '2027',
-      stat_grad_label: 'تقني سامٍ (معهد INSFP)',
+      stat_grad_value: 'ويب وجوال',
+      stat_grad_label: 'تقني سامٍ (INSFP سيدي عبد الله)',
       stat_lang_value: 'AR / EN / FR',
       stat_lang_label: 'جاهز لفرق العمل عن بُعد',
 
@@ -377,7 +377,7 @@ const resources = {
       exp_title_1: 'الخبرات',
       exp_title_2: 'المهنية.',
       exp_summary:
-        'خبرة تطبيقية في بيئة الشركات بالتوازي مع التكوين الأكاديمي في تطوير الويب والجوال (التخرج في 2027).',
+        'خبرة تطبيقية في بيئة الشركات بالتوازي مع التكوين المتخصص في تطوير الويب وتطبيقات الجوال.',
       exp_1_period: '2024 – الآن',
       exp_1_title: 'ANEP Messagerie Express',
       exp_1_role: 'مطور ويب متكامل (تمهين مهني)',
@@ -388,11 +388,11 @@ const resources = {
       exp_2_role: 'متدرب هندسة واجهات أمامية (Frontend)',
       exp_2_desc:
         'بناء مكونات واجهة مستخدم متجاوبة، تحسين تجربة المستخدم (UI/UX)، وكتابة كود نظيف وقابل للصيانة ضمن فريق عمل.',
-      exp_3_period: '2024 – 2027 (متوقع)',
-      exp_3_title: 'معهد INSFP سيدي عبد الله',
+      exp_3_period: '2024 – الآن',
+      exp_3_title: 'المعهد الوطني المتخصص في التكوين المهني – سيدي عبد الله (INSFP)',
       exp_3_role: 'تقني سامٍ في تطوير الويب والجوال',
       exp_3_desc:
-        'تكوين متخصص بنمط التمهين في هندسة الويب، برمجة Python، قواعد البيانات، وتطوير تطبيقات الجوال عبر Flutter — متاح للعمل أونلاين بالتوازي مع إتمام التخرج في 2027.',
+        'تكوين متخصص بنمط التمهين في هندسة الويب، برمجة Python، قواعد البيانات، وتطوير تطبيقات الجوال عبر Flutter.',
       exp_4_period: '2024',
       exp_4_title: 'British Council & Insight Academy',
       exp_4_role: 'الإنجليزية التقنية والتواصل المهني',
@@ -404,10 +404,10 @@ const resources = {
       exp_extra_1_desc:
         'دمج استراتيجيات تحسين محركات البحث (SEO) مع WordPress وواجهات React لبناء مواقع تحقق نتائج فعلية.',
       exp_extra_2_kicker: 'الجاهزية للعمل أونلاين',
-      exp_extra_2_title: 'جاهز للعمل عن بُعد والفريلانس (خريج 2027)',
+      exp_extra_2_title: 'جاهز للعمل عن بُعد والفريلانس',
       exp_extra_2_sub: 'Git • كود نظيف • التزام بالمواعيد',
       exp_extra_2_desc:
-        'متاح فوراً لفرص العمل عن بُعد (Junior / Intern)، مشاريع الفريلانس، وصيانة وتطوير مواقع الشركات.',
+        'متاح فوراً لفرص العمل عن بُعد، مشاريع الفريلانس، وصيانة وتطوير تطبيقات الويب والجوال.',
 
       // Projects
       projects_kicker: 'معرض الأعمال',
@@ -470,9 +470,9 @@ const resources = {
       footer_cta: 'جاهز لتقديم قيمة حقيقية لفريقكم.',
       footer_status: 'متاح للعمل عن بُعد ومشاريع الفريلانس',
       footer_bio:
-        'مطور ويب وجوال متكامل (تخرج 2027) متخصص في بناء تطبيقات React و Laravel و Flutter و Python بجودة عالية.',
+        'مطور ويب وجوال متكامل متخصص في بناء تطبيقات React و Laravel و Flutter و Python بجودة عالية.',
       footer_connect: 'روابط التواصل المباشر',
-      footer_role: 'جاهز للعمل عن بُعد والفريلانس • دفعة 2027',
+      footer_role: 'جاهز للعمل عن بُعد والفريلانس',
     },
   },
 };
